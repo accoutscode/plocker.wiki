@@ -1,4 +1,19 @@
 传输控制协议（TCP，Transmission Control Protocol）是一种面向连接的、可靠的、基于字节流的传输层通信协议，由IETF的RFC 793 [1]  定义。
 TCP旨在适应支持多网络应用的分层协议层次结构。 连接到不同但互连的计算机通信网络的主计算机中的成对进程之间依靠TCP提供可靠的通信服务。TCP假设它可以从较低级别的协议获得简单的，可能不可靠的数据报服务。 原则上，TCP应该能够在从硬线连接到分组交换或电路交换网络的各种通信系统之上操作。
-###连接
-TCP连接
+
+----
+TCP3握手
+----
+client:你好，我要连接你的服务器（client发送syn）
+server：好的（server发送syn+ack）
+client：好的好的（clinet发送syn+ack+ack）
+建立连接成功
+完成连接后。。。
+TCP4浑手
+client:我可以走了吗？(client发送FIN）
+server：等一下（server发送FIN+ACK，现在是CLASS_WAIT）
+server：好的，你可以走了（server发送FIN+ACK+ACK）
+
+client：好的（CLIENT发送FIN+ACK+ACK+ACK）
+
+
